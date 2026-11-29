@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  margin:0;
+  font-family:Inter,system-ui,sans-serif;
+  background:#F8FAFC;
+  color:#0F172A;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+.container-xl{
+  max-width:1440px;
+  margin:auto;
+  padding:0 32px;
+}
+
+.section{
+  padding:96px 0;
+}
